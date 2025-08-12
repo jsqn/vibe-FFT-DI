@@ -1,0 +1,14 @@
+[project]
+name = "vibecoded"
+version = "0.1.0"
+description = "A Python library for calculating light diffraction using the FFT-DI Rayleigh-Sommerfeld method."
+authors = [{ name = "Gemini" }]
+license = { text = "Apache-2.0" }
+requires-python = ">=3.8"
+dependencies = [
+    "numpy",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"

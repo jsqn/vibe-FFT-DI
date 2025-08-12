@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: vibecoded
+Version: 0.1.0
+Summary: A Python library for calculating light diffraction using the FFT-DI Rayleigh-Sommerfeld method.
+Author: Gemini
+License: Apache-2.0
+Requires-Python: >=3.8
+Requires-Dist: numpy

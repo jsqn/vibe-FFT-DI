@@ -1,3 +1,23 @@
+# Introduction
+This is a test to check how useful can vibecoding tools be in physics/engineering. My goal was to implement a complex algorithm in python with gemini LLM, with only the original paper as reference. 
+
+The only conceptual mistake in the code has been the following line:
+```python
+FFT_H = np.fft.fft2(np.fft.ifft2shift(H))
+```
+where the correct line is:
+```python
+FFT_H = np.fft.fft2(H)
+```
+After noticing the issue, the LLM still justified itself that the ifft should be there. 
+More minor mistakes were detected like the init file being empty.
+
+LLM used to convert paper to prompt: Gemini 2.5 Pro
+Tool for generating the code: gemini-cli
+Paper used: https://doi.org/10.1364/AO.45.001102
+The idea of using FFT-DI came from this optics library: https://github.com/optbrea/diffractio
+Generated code: https://github.com/jsqn/vibe-FFT-DI
+
 # Vibecoded: Rayleigh-Sommerfeld Diffraction Library
 
 This Python library calculates light diffraction using the Fast-Fourier-Transform-based Direct Integration (FFT-DI) method from the paper "Fast-Fourier-transform based numerical integration method for the Rayleigh-Sommerfeld diffraction formula" by Shen and Wang.

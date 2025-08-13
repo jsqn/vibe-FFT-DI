@@ -91,7 +91,7 @@ class RayleighSommerfeld:
 
         # Perform the FFTs
         FFT_U = np.fft.fft2(U_padded)
-        FFT_H = np.fft.fft2(H) # ifftshift is needed here for correct convolution
+        FFT_H = np.fft.fft2(H)
 
         # Multiply in the frequency domain
         FFT_S = FFT_U * FFT_H

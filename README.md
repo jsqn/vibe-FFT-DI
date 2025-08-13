@@ -12,11 +12,11 @@ FFT_H = np.fft.fft2(H)
 After noticing the issue, the LLM still justified itself that the ifft should be there. 
 More minor mistakes were detected like the init file being empty.
 
-LLM used to convert paper to prompt: Gemini 2.5 Pro
-Tool for generating the code: gemini-cli
-Paper used: https://doi.org/10.1364/AO.45.001102
-The idea of using FFT-DI came from this optics library: https://github.com/optbrea/diffractio
-Generated code: https://github.com/jsqn/vibe-FFT-DI
+- LLM used to convert paper to prompt: Gemini 2.5 Pro
+- Tool for generating the code: gemini-cli
+- Paper used: https://doi.org/10.1364/AO.45.001102
+- The idea of using FFT-DI came from this optics library: https://github.com/optbrea/diffractio
+- Generated code: https://github.com/jsqn/vibe-FFT-DI
 
 # Vibecoded: Rayleigh-Sommerfeld Diffraction Library
 
